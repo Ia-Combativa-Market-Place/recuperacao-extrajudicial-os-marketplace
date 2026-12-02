@@ -4,7 +4,7 @@ Preparação da recuperação extrajudicial pelo advogado do devedor ou do credo
 
 ## Instalação no Cowork
 
-No Claude Desktop, abra a área de plugins do Cowork, escolha adicionar um marketplace e informe `https://github.com/sbroggioadv/recuperacao-extrajudicial-os-marketplace`. Instale **recuperacao-extrajudicial-os**, abra uma conversa e execute `/recuperacao-extrajudicial-install` para configurar; use `/recuperacao-extrajudicial-master` para conduzir o trabalho.
+No Claude Desktop, abra a área de plugins do Cowork, escolha adicionar um marketplace e informe `https://github.com/Ia-Combativa-Market-Place/recuperacao-extrajudicial-os-marketplace`. Instale **recuperacao-extrajudicial-os**, abra uma conversa e execute `/recuperacao-extrajudicial-install` para configurar; use `/recuperacao-extrajudicial-master` para conduzir o trabalho.
 
 ## Escopo e limites
 
